@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <a href="https://apurvathakker.me"><img src="https://img.shields.io/badge/Website-4542FF?style=for-the-badge&logo=firefox&logoColor=white" /></a>
+  <a href="https://iapurva.com"><img src="https://img.shields.io/badge/Website-4542FF?style=for-the-badge&logo=firefox&logoColor=white" /></a>
   <a href="https://linkedin.com/in/apurva-thakker-09"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:apurvathakker9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://youtube.com/c/apurvathakker"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
@@ -124,7 +124,7 @@ const apurva = {
   <br>
   
   📧 **Email:** apurvathakker9@gmail.com  
-  🌐 **Website:** [apurvathakker.me](https://apurvathakker.me)  
+  🌐 **Website:** [iapurva.com](https://iapurva.com)  
   💼 **LinkedIn:** [/in/apurva-thakker-09](https://linkedin.com/in/apurva-thakker-09)
   
 </div>
